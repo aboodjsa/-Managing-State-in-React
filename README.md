@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# React To-Do List Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a simple To-Do List application built with React for practicing state management.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Add new tasks
+- Edit existing tasks
+- Delete tasks with confirmation
+- Mark tasks as completed
+- Form validation for task name and description
+- Persist tasks using localStorage
+- Clean and responsive user interface
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- `App.js` → main app logic and state
+- `TaskForm.js` → form for adding and editing tasks
+- `TaskList.js` → displays all tasks
+- `TaskItem.js` → displays a single task
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## How to Run Locally
 
-### `npm test`
+1. Clone the repository
+2. Open the project folder in VS Code
+3. Run:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+npm start
 
-### `npm run build`
+4.Open the browser at http://localhost:3000
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Notes
+Tasks are saved in the browser using localStorage
+Editing a task pre-fills the form with its current details
+Completed tasks are visually distinguished from active tasks
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## What to say if your marker asks about state management
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+You can explain it like this:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- `useState` is used to manage the task list and the currently edited task.
+- `useEffect` is used to load tasks from `localStorage` when the app starts.
+- another `useEffect` saves tasks whenever the task list changes.
+- form state is managed inside `TaskForm`.
+- the app follows component-based structure for clean state flow.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Optional improvement for extra marks
 
-## Learn More
+If you want to impress your marker more, add task filtering:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- All
+- Completed
+- Active
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+That is optional, so first make the main version work perfectly.
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Very important copy-paste order
 
-### Analyzing the Bundle Size
+Do this in order:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. create project
+2. replace `src/index.js`
+3. replace `src/App.js`
+4. create `components/TaskForm.js`
+5. create `components/TaskList.js`
+6. create `components/TaskItem.js`
+7. replace `src/App.css`
+8. run:
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm start
