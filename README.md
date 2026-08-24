@@ -1,7 +1,6 @@
 # React To-Do List Application
 
 This project is a simple To-Do List application built with React for practicing state management.
-
 ## Features
 
 - Add new tasks
@@ -60,7 +59,6 @@ If you want to impress your marker more, add task filtering:
 - Active
 
 That is optional, so first make the main version work perfectly.
-
 ---
 
 ## Very important copy-paste order
